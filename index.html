@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Able Plumbing and Backflow Prevention — family-owned plumbing serving Middleburg, Orange Park, and Jacksonville FL since 1958. 24-hour emergency service, backflow testing, water heaters, repipes, and more." />
+  <title>Able Plumbing &amp; Backflow Prevention | Middleburg, FL</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Source Sans 3', sans-serif; font-size: 20px; color: #1c1c1e; background: #fff; line-height: 1.6; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    :root {
+      --navy: #0d1f3c; --navy-mid: #162d52; --navy-light: #1e3d6e;
+      --steel: #4a6080; --steel-light: #7a90a8; --steel-pale: #e8eef5;
+      --accent: #2b6cb0; --accent-bright: #3b82c4;
+      --off-white: #f4f6f9; --border: #d0d8e4;
+      --text-mid: #3a4d63; --text-muted: #6b7f96;
+      --radius-sm: 4px; --radius-md: 8px; --radius-lg: 12px;
+    }
+
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+    h1, h2, h3, h4 { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 0.02em; line-height: 1.1; }
+
+    .section-label { display: inline-block; font-family: 'Oswald', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-bright); margin-bottom: 12px; }
+    .section-title { font-size: 38px; font-weight: 700; color: var(--navy); margin-bottom: 16px; }
+    .section-sub { font-size: 20px; color: var(--text-mid); line-height: 1.65; max-width: 580px; }
+
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 28px; border-radius: var(--radius-sm); font-family: 'Oswald', sans-serif; font-size: 17px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border: none; cursor: pointer; transition: opacity 0.15s, transform 0.1s; text-decoration: none; white-space: nowrap; }
+    .btn:hover { opacity: 0.88; }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-red { background: #c0392b; color: #fff; }
+    .btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.5); }
+    .btn-ghost { background: var(--steel-pale); color: var(--navy); }
+    .btn-white { background: #fff; color: #c0392b; font-family: 'Oswald', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 14px 28px; border-radius: var(--radius-sm); border: none; cursor: pointer; transition: opacity 0.15s; text-decoration: none; display: inline-block; }
+    .btn-white:hover { opacity: 0.9; }
+
+    .nav { position: sticky; top: 0; z-index: 100; background: var(--navy); border-bottom: 3px solid var(--accent); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 0 32px; max-width: 1200px; margin: 0 auto; height: 68px; }
+    .nav-logo-name { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 18px; color: #fff; text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.1; }
+    .nav-logo-sub { font-size: 12px; color: var(--steel-light); margin-top: 2px; }
+    .nav-links { display: flex; gap: 0; list-style: none; height: 100%; }
+    .nav-links li { display: flex; }
+    .nav-links a { display: flex; align-items: center; padding: 0 20px; font-family: 'Oswald', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: #c8d6e8; height: 100%; border-bottom: 3px solid transparent; margin-bottom: -3px; transition: color 0.15s, border-color 0.15s; }
+    .nav-links a:hover { color: #fff; border-bottom-color: var(--accent-bright); }
+    .nav-cta { background: #c0392b; color: #fff; padding: 10px 20px; border-radius: var(--radius-sm); font-family: 'Oswald', sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; transition: background 0.15s; }
+    .nav-cta:hover { background: #a93226; }
+
+    .hero {
+      position: relative;
+      padding: 96px 32px 88px;
+      border-bottom: 4px solid var(--accent);
+      background-color: var(--navy);
+      background-image: url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1600&auto=format&fit=crop&q=80');
+      background-size: cover;
+      background-position: center 40%;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(100deg, rgba(13,31,60,0.97) 40%, rgba(13,31,60,0.75) 70%, rgba(13,31,60,0.5) 100%);
+      z-index: 0;
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 300px; gap: 64px; align-items: center; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 10px; background: rgba(43,108,176,0.2); border: 1px solid rgba(43,108,176,0.4); color: #93c5fd; font-family: 'Oswald', sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 14px; border-radius: var(--radius-sm); margin-bottom: 24px; }
+    .hero-eyebrow-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #3b82f6; flex-shrink: 0; }
+    .hero h1 { font-size: 60px; font-weight: 700; color: #fff; margin-bottom: 24px; line-height: 1.05; }
+    .hero h1 span { color: var(--accent-bright); display: block; }
+    .hero-desc { font-size: 20px; color: #94a3b8; line-height: 1.7; margin-bottom: 36px; max-width: 540px; }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); border-top: 3px solid var(--accent); border-radius: var(--radius-md); padding: 36px 28px; }
+    .hero-stat { padding-bottom: 24px; margin-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .hero-stat:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: none; }
+    .hero-stat-num { font-family: 'Oswald', sans-serif; font-size: 44px; font-weight: 700; color: #fff; line-height: 1; }
+    .hero-stat-label { font-size: 15px; color: var(--steel-light); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.05em; font-family: 'Oswald', sans-serif; font-weight: 400; }
+
+    .trust-bar { background: var(--navy-mid); border-bottom: 1px solid rgba(255,255,255,0.07); padding: 16px 32px; }
+    .trust-bar-inner { max-width: 1200px; margin: 0 auto; display: flex; gap: 36px; flex-wrap: wrap; align-items: center; }
+    .trust-item { display: flex; align-items: center; gap: 10px; font-family: 'Oswald', sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: #7fa8cc; }
+    .trust-check { width: 18px; height: 18px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 11px; flex-shrink: 0; font-weight: 700; }
+
+    .services-section { padding: 88px 32px; background: var(--off-white); }
+    .services-inner { max-width: 1200px; margin: 0 auto; }
+    .services-header { margin-bottom: 48px; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .service-card { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--navy); border-radius: var(--radius-md); padding: 28px 24px; transition: border-top-color 0.2s, transform 0.15s; }
+    .service-card:hover { border-top-color: var(--accent); transform: translateY(-2px); }
+    .service-icon { width: 48px; height: 48px; background: var(--navy); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+    .service-icon svg { width: 24px; height: 24px; stroke: #fff; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .service-name { font-family: 'Oswald', sans-serif; font-size: 18px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; color: var(--navy); margin-bottom: 10px; }
+    .service-desc { font-size: 18px; color: var(--text-mid); line-height: 1.55; }
+
+    .emergency { background: #c0392b; }
+    .emergency-inner { max-width: 1200px; margin: 0 auto; padding: 44px 32px; display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; }
+    .emergency-label { font-family: 'Oswald', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.65); margin-bottom: 6px; }
+    .emergency-text h3 { font-family: 'Oswald', sans-serif; font-size: 28px; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 0.03em; }
+    .emergency-phone { font-family: 'Oswald', sans-serif; font-size: 40px; font-weight: 700; color: #fff; letter-spacing: 0.04em; white-space: nowrap; }
+
+    .about-section { padding: 88px 32px; background: #fff; }
+    .about-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
+    .about-year-block { display: flex; align-items: baseline; gap: 16px; margin-bottom: 24px; padding-bottom: 24px; border-bottom: 3px solid var(--navy); }
+    .about-year { font-family: 'Oswald', sans-serif; font-size: 80px; font-weight: 700; color: var(--navy); line-height: 1; }
+    .about-year-label { font-family: 'Oswald', sans-serif; font-size: 16px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--steel); line-height: 1.3; }
+    .about-body { font-size: 20px; color: var(--text-mid); line-height: 1.75; margin-bottom: 20px; }
+    .review-card { background: var(--navy); border-radius: var(--radius-md); padding: 36px; position: relative; overflow: hidden; }
+    .review-stars { color: #f59e0b; font-size: 22px; margin-bottom: 16px; letter-spacing: 2px; }
+    .review-text { font-size: 19px; color: #c8d8eb; line-height: 1.7; margin-bottom: 24px; font-style: italic; }
+    .reviewer-divider { width: 40px; height: 3px; background: var(--accent); margin-bottom: 14px; }
+    .reviewer-name { font-family: 'Oswald', sans-serif; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #fff; }
+    .reviewer-meta { font-size: 16px; color: var(--steel-light); margin-top: 3px; }
+
+    .why-section { padding: 88px 32px; background: var(--navy); }
+    .why-inner { max-width: 1200px; margin: 0 auto; }
+    .why-section .section-label { color: #7fb3d3; }
+    .why-section .section-title { color: #fff; }
+    .why-section .section-sub { color: #7a90a8; }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 56px; border: 2px solid rgba(255,255,255,0.08); border-radius: var(--radius-md); overflow: hidden; }
+    .why-card { padding: 36px 28px; background: rgba(255,255,255,0.03); border-right: 2px solid rgba(255,255,255,0.06); transition: background 0.2s; }
+    .why-card:last-child { border-right: none; }
+    .why-card:hover { background: rgba(255,255,255,0.06); }
+    .why-num { font-family: 'Oswald', sans-serif; font-size: 48px; font-weight: 700; color: var(--accent); line-height: 1; margin-bottom: 16px; opacity: 0.7; }
+    .why-title { font-family: 'Oswald', sans-serif; font-size: 19px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: #fff; margin-bottom: 10px; }
+    .why-desc { font-size: 18px; color: #7a90a8; line-height: 1.6; }
+
+    .cta-section { background: var(--off-white); border-top: 4px solid var(--navy); padding: 88px 32px; text-align: center; }
+    .cta-section .section-title { color: var(--navy); margin: 0 auto 16px; }
+    .cta-section .section-sub { margin: 0 auto 16px; }
+    .cta-phone { font-family: 'Oswald', sans-serif; font-size: 48px; font-weight: 700; color: var(--navy); letter-spacing: 0.04em; margin: 28px 0 8px; }
+    .cta-email { font-size: 20px; color: var(--steel); margin-bottom: 36px; }
+    .cta-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+    footer { background: #070e1a; padding: 64px 32px 28px; border-top: 4px solid var(--accent); }
+    .footer-inner { max-width: 1200px; margin: 0 auto; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 56px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.07); margin-bottom: 24px; }
+    .footer-logo { font-family: 'Oswald', sans-serif; font-size: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #fff; margin-bottom: 6px; }
+    .footer-tagline { font-size: 16px; color: #3d5a78; font-style: italic; margin-bottom: 24px; }
+    .footer-contact-line { font-size: 17px; color: #6b8aaa; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; }
+    .footer-contact-line a:hover { color: #fff; }
+    .footer-col-title { font-family: 'Oswald', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-bright); margin-bottom: 16px; }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 10px; }
+    .footer-links a { font-size: 17px; color: #4d6a84; transition: color 0.15s; }
+    .footer-links a:hover { color: #fff; }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 14px; color: #253a52; }
+
+    @media (max-width: 880px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-card { display: grid; grid-template-columns: repeat(3,1fr); }
+      .hero-stat { padding-bottom: 0; margin-bottom: 0; border-bottom: none; }
+      .hero h1 { font-size: 42px; }
+      .about-inner { grid-template-columns: 1fr; gap: 48px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .why-card { border-right: none; border-bottom: 2px solid rgba(255,255,255,0.06); }
+      .why-card:last-child { border-bottom: none; }
+    }
+    @media (max-width: 560px) {
+      .hero h1 { font-size: 32px; }
+      .hero-card { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .section-title { font-size: 28px; }
+      .cta-phone { font-size: 34px; }
+      .emergency-phone { font-size: 28px; }
+    }
+  </style>
+
+
+</head>
+<body>
+
+  <!-- NAV -->
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="#" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
+          <!-- Pipe wrench icon mark -->
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="38" height="38" rx="4" fill="#2b6cb0"/>
+            <path d="M26.5 10.5c-1.2-.4-2.8-.3-4 .6l-9 9c-1 .9-1.4 2.3-1 3.6.4 1.2 1.4 2.2 2.6 2.6 1.2.4 2.7.1 3.7-.8l9-9c.9-1 1.1-2.5.7-3.7" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="14" cy="24" r="2.5" stroke="#fff" stroke-width="1.8"/>
+            <line x1="10" y1="28" x2="12.2" y2="25.8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <div class="nav-logo-name">Able Plumbing &amp; Backflow Prevention</div>
+            <div class="nav-logo-sub">Middleburg, FL &middot; Clay &amp; Duval Counties &middot; Est. 1958</div>
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#why">Why Able</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="tel:9042982880" class="nav-cta">&#9742; 904-298-2880</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>Family Owned &amp; Operated Since 1958</div>
+          <h1 id="hero-heading">Plumbing Done Right.<span>The First Time.</span></h1>
+          <p class="hero-desc">Licensed plumbing, backflow prevention, and water heater specialists serving Middleburg, Orange Park, and Jacksonville. Available 24/7 for emergencies &mdash; because water problems don't wait.</p>
+          <div class="hero-btns">
+            <a href="tel:9042982880" class="btn btn-red">&#9742; Emergency Service</a>
+            <a href="#services" class="btn btn-outline">View Services</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Quick facts">
+          <div class="hero-stat">
+            <div class="hero-stat-num">65+</div>
+            <div class="hero-stat-label">Years in Business</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">24/7</div>
+            <div class="hero-stat-label">Emergency Service</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">Top 2%</div>
+            <div class="hero-stat-label">FL Contractors</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar">
+      <div class="trust-bar-inner">
+        <div class="trust-item"><div class="trust-check">&#10003;</div>Clay County Utility Approved Backflow Tester</div>
+        <div class="trust-item"><div class="trust-check">&#10003;</div>Top 2% of Florida Licensed Contractors</div>
+        <div class="trust-item"><div class="trust-check">&#10003;</div>Residential &amp; Commercial</div>
+        <div class="trust-item"><div class="trust-check">&#10003;</div>Licensed &amp; Fully Insured</div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="services-section" id="services" aria-labelledby="services-heading">
+      <div class="services-inner">
+        <div class="services-header">
+          <span class="section-label">What We Do</span>
+          <h2 class="section-title" id="services-heading">Full-Service Plumbing for Homes &amp; Businesses</h2>
+          <p class="section-sub">From a dripping faucet to a full repipe, we handle it all with the same craftsmanship that has kept customers calling us back for over six decades.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/></svg></div>
+            <div class="service-name">24-Hour Emergency Repairs</div>
+            <div class="service-desc">Day or night, weekends and holidays &mdash; we are on call when a crisis hits your home or business.</div>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2C8 6 5 10 5 14a7 7 0 0014 0c0-4-3-8-7-12z"/></svg></div>
+            <div class="service-name">Tankless &amp; Hybrid Water Heaters</div>
+            <div class="service-desc">Installation, repair, and upgrades for all major brands. Cut your energy bill and never run out of hot water.</div>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></svg></div>
+            <div class="service-name">Backflow Prevention &amp; Testing</div>
+            <div class="service-desc">Certified testing, repairs, and compliance documentation. Officially approved by Clay County Utility.</div>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4-1.4l8-8a1 1 0 011.4 0z"/><path d="M15 3l6 6-2 2-6-6z"/></svg></div>
+            <div class="service-name">Repipes &amp; Remodels</div>
+            <div class="service-desc">Full repipes and bathroom or kitchen remodel plumbing &mdash; done right and built to last.</div>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm0 6v6"/><path d="M9 18h6"/></svg></div>
+            <div class="service-name">Whole-Home Water Filtration</div>
+            <div class="service-desc">Salt-free, no-electric softener and filter systems. Cleaner water with zero ongoing maintenance hassle.</div>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg></div>
+            <div class="service-name">Commercial Plumbing</div>
+            <div class="service-desc">Restaurants, offices, and multi-unit properties serviced with full commercial expertise.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMERGENCY BANNER -->
+    <div class="emergency" aria-label="Emergency contact">
+      <div class="emergency-inner">
+        <div class="emergency-text">
+          <div class="emergency-label">Available 24 Hours a Day, 7 Days a Week</div>
+          <h3>Plumbing Emergency? We Pick Up.</h3>
+        </div>
+        <div class="emergency-phone"><a href="tel:9042982880" style="color:inherit;">904-298-2880</a></div>
+        <a href="tel:9042982880" class="btn-white">Call Now</a>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="about-inner">
+        <div>
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title" id="about-heading">A Family Business Built on Hard Work</h2>
+          <div class="about-year-block">
+            <div class="about-year">1958</div>
+            <div class="about-year-label">Year We Opened<br>Our Doors</div>
+          </div>
+          <p class="about-body">Able Plumbing started as a neighborhood service &mdash; and that is still exactly what we are. Managed today by the Ramsey family, we bring the same honesty and craftsmanship to every job that earned us thousands of loyal customers over six decades.</p>
+          <p class="about-body">We are not a call center. When you call Able, you talk to us &mdash; and we show up. Residential or commercial, routine or emergency, we treat every job like it is in our own home.</p>
+          <a href="#contact" class="btn btn-ghost" style="margin-top:12px;">Get in Touch &rarr;</a>
+        </div>
+        <div>
+          <article class="review-card" aria-label="Customer review">
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-text">"I was losing 200 gallons of water an hour. I was looking at a $1,000 water bill. John came out, had a look, and suggested just running a new line from the box to the main. Problem solved. Thank you John. Call Able Plumbing."</p>
+            <div class="reviewer-divider"></div>
+            <div class="reviewer-name">James Cotton</div>
+            <div class="reviewer-meta">Local Guide &middot; August 2025</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why-section" id="why" aria-labelledby="why-heading">
+      <div class="why-inner">
+        <span class="section-label">Why Able</span>
+        <h2 class="section-title" id="why-heading">What Sets Us Apart</h2>
+        <p class="section-sub">Plenty of plumbers can fix a leak. Not all of them have built a 65-year reputation doing it.</p>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-num">01</div>
+            <div class="why-title">True 24/7 Emergency Service</div>
+            <div class="why-desc">Not an answering service &mdash; real licensed plumbers available for real emergencies at any hour.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-num">02</div>
+            <div class="why-title">Certified Backflow Specialists</div>
+            <div class="why-desc">One of Clay County Utility's approved backflow testers. Compliance paperwork handled for you.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-num">03</div>
+            <div class="why-title">Top 2% Florida Contractor Ranking</div>
+            <div class="why-desc">BuildZoom score of 115 &mdash; placing us above 98% of 191,000+ licensed Florida contractors.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-num">04</div>
+            <div class="why-title">Family-Owned. Community-First.</div>
+            <div class="why-desc">We live here too. Our name is on every job &mdash; and we stand behind every one of them.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact" aria-labelledby="cta-heading">
+      <span class="section-label">Get Started</span>
+      <h2 class="section-title" id="cta-heading" style="max-width:540px;margin:0 auto 16px;">Ready to Talk to a Real Plumber?</h2>
+      <p class="section-sub" style="margin:0 auto;">Call us or send an email. We respond fast &mdash; because plumbing problems do not wait.</p>
+      <div class="cta-phone"><a href="tel:9042982880" style="color:inherit;">904-298-2880</a></div>
+      <div class="cta-email"><a href="mailto:office@ableplumbingbfp.com" style="color:inherit;">office@ableplumbingbfp.com</a></div>
+      <div class="cta-btns">
+        <a href="tel:9042982880" class="btn btn-red">Call Now</a>
+        <a href="mailto:office@ableplumbingbfp.com" class="btn btn-primary">Send an Email</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">Able Plumbing &amp; Backflow Prevention</div>
+          <div class="footer-tagline">Plumbing is our craft. Quality is our promise.</div>
+          <div class="footer-contact-line">&#9742; <a href="tel:9042982880" style="color:inherit;">904-298-2880</a></div>
+          <div class="footer-contact-line">&#9993; <a href="mailto:office@ableplumbingbfp.com" style="color:inherit;">office@ableplumbingbfp.com</a></div>
+          <div class="footer-contact-line">&#128205; PO Box 130, Middleburg, FL 32068</div>
+        </div>
+        <div>
+          <div class="footer-col-title">Services</div>
+          <ul class="footer-links">
+            <li><a href="#services">Emergency Repairs</a></li>
+            <li><a href="#services">Water Heaters</a></li>
+            <li><a href="#services">Backflow Prevention</a></li>
+            <li><a href="#services">Repipes</a></li>
+            <li><a href="#services">Water Filtration</a></li>
+            <li><a href="#services">Commercial</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#why">Why Able</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="footer-col-title" style="margin-top:24px;">Service Area</div>
+          <ul class="footer-links">
+            <li>Middleburg, FL</li>
+            <li>Orange Park, FL</li>
+            <li>Jacksonville, FL</li>
+            <li>Clay &amp; Duval Counties</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 Able Plumbing and Backflow Prevention LLC</span>
+        <span>Designed by Emerald Coast Design LLC</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
